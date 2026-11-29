@@ -1,0 +1,17 @@
+[Unit]
+Description=Exness AI Forex & Gold Scalper (AegisQuant MT5 Operations Server)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/AI-FOREX-ROBOT
+EnvironmentFile=/opt/AI-FOREX-ROBOT/.env
+ExecStart=/usr/bin/npm run start
+Restart=always
+RestartSec=5
+StandardOutput=append:/opt/AI-FOREX-ROBOT/logs/service.out.log
+StandardError=append:/opt/AI-FOREX-ROBOT/logs/service.err.log
+
+[Install]
+WantedBy=multi-user.target

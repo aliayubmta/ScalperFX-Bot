@@ -1,0 +1,6 @@
+{
+  "name": "AegisQuant MT5 — Autonomous Forex & Gold Scalping System",
+  "description": "Autonomous multi-timeframe Forex and XAUUSD algorithmic scalping architecture combining an MQL5 MetaTrader 5 execution engine, Python quantitative & SMC AI decision engine, independent capital protection, backtesting lab, and web operations dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
